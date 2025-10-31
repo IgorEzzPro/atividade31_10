@@ -1,0 +1,82 @@
+    /* Estilo geral */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #9a58df, #2575fc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    /* Container do formulário */
+    .login-container  {
+      background: #e745ea;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .login-container h1 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    
+    /* Estilo dos inputs */
+    .login-container input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #f90637;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    /* Botão de login */
+    .login-container button {
+      width: 100%;
+      padding: 10px;
+      background: #2575fc;
+      color: #f4f1f1;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .login-container button:hover {
+      background: #6a11cb;
+    }
+
+    /* Link de recuperação */
+    .login-container a {
+      display: block;
+      margin-top: 15px;
+      color: #2575fc;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .login-container a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #666;
+    }
+    .login-container {
+    border: 5px solid transparent;
+    border-image: linear-gradient(45deg, #e13ac5, #00ff00, #0000ff) 1;
+    animation: rotate-border 3s linear infinite;
+    }
+    @keyframes rotate-border {
+    from {
+   border-image-source: linear-gradient(45deg, #76e23f, #c0e90d, #f5192c);
+
+    }
+}
